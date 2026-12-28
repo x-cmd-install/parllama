@@ -14,11 +14,11 @@ x install parllama
 
 ## Code insight
 
-Total: **24,928** lines of code across **187** files in the top 5 languages.
+Total: **24,974** lines of code across **188** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 24,344 | 962 | 5,044 | 180 |
+| Python | 24,390 | 962 | 5,056 | 181 |
 | Json | 248 | 0 | 0 | 3 |
 | Toml | 189 | 30 | 27 | 2 |
 | Makefile | 132 | 15 | 43 | 1 |
@@ -31,37 +31,37 @@ Total: **24,928** lines of code across **187** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.10.1` (2026-10-16)
-- **Last commit**: 2026-10-16
+- **Latest**: `v0.10.2` (2026-12-27)
+- **Last commit**: 2026-12-27
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 502 · **Forks**: 27 · **Open issues**: 40 · **Contributors**: 5
+- **Stars**: 502 · **Forks**: 27 · **Open issues**: 41 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 51 · **Merged PRs**: 30 · **Open PRs**: 1 · **Closed issues**: 40 · **Open issues**: 0 · **Commits**: 308
+- **Releases**: 52 · **Merged PRs**: 30 · **Open PRs**: 1 · **Closed issues**: 41 · **Open issues**: 0 · **Commits**: 310
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-28 | 2 | 0 | 0 | 0 | 0 | 79 |
-| last180d | 2026-06-30 | 5 | 3 | 0 | 1 | 0 | 82 |
-| 360d | 2026-01-01 | 9 | 7 | 1 | 2 | 0 | 145 |
-| last720d | 2025-01-06 | 33 | 12 | 1 | 27 | 0 | 262 |
+| 30d | 2026-11-28 | 1 | 0 | 0 | 1 | 0 | 2 |
+| last60d | 2026-10-29 | 1 | 0 | 0 | 1 | 0 | 2 |
+| 90d | 2026-09-29 | 3 | 0 | 0 | 1 | 0 | 81 |
+| last180d | 2026-07-01 | 6 | 3 | 0 | 2 | 0 | 84 |
+| 360d | 2026-01-02 | 10 | 7 | 1 | 3 | 0 | 147 |
+| last720d | 2025-01-07 | 34 | 12 | 1 | 28 | 0 | 264 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [parllama-0.10.1-py3-none-any.whl](https://github.com/paulrobello/parllama/releases/download/v0.10.1/parllama-0.10.1-py3-none-any.whl) | 270.7 KiB | `other` |
-| [parllama-0.10.1-py3-none-any.whl.sigstore.json](https://github.com/paulrobello/parllama/releases/download/v0.10.1/parllama-0.10.1-py3-none-any.whl.sigstore.json) | 11.2 KiB | `other` |
-| [parllama-0.10.1.tar.gz](https://github.com/paulrobello/parllama/releases/download/v0.10.1/parllama-0.10.1.tar.gz) | 214.0 KiB | `native/unknown` |
-| [parllama-0.10.1.tar.gz.sigstore.json](https://github.com/paulrobello/parllama/releases/download/v0.10.1/parllama-0.10.1.tar.gz.sigstore.json) | 11.1 KiB | `other` |
+| [parllama-0.10.2-py3-none-any.whl](https://github.com/paulrobello/parllama/releases/download/v0.10.2/parllama-0.10.2-py3-none-any.whl) | 270.8 KiB | `other` |
+| [parllama-0.10.2-py3-none-any.whl.sigstore.json](https://github.com/paulrobello/parllama/releases/download/v0.10.2/parllama-0.10.2-py3-none-any.whl.sigstore.json) | 10.8 KiB | `other` |
+| [parllama-0.10.2.tar.gz](https://github.com/paulrobello/parllama/releases/download/v0.10.2/parllama-0.10.2.tar.gz) | 214.2 KiB | `native/unknown` |
+| [parllama-0.10.2.tar.gz.sigstore.json](https://github.com/paulrobello/parllama/releases/download/v0.10.2/parllama-0.10.2.tar.gz.sigstore.json) | 10.8 KiB | `other` |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for parllama lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:37:43Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:07:35Z._
