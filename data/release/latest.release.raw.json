@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 277287,
       "digest": "sha256:ca913c1591e7ebb859fc976079ebd97872bfbd47fceef4cffa35107e65ed9d8b",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-27T23:30:20Z",
       "updated_at": "2026-12-27T23:30:20Z",
       "browser_download_url": "https://github.com/paulrobello/parllama/releases/download/v0.10.2/parllama-0.10.2-py3-none-any.whl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 11094,
       "digest": "sha256:a99fc5d9fc40137732b1ba9584c41e317346ededd492e5bbe64d5ea9a895a840",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-27T23:30:20Z",
       "updated_at": "2026-12-27T23:30:20Z",
       "browser_download_url": "https://github.com/paulrobello/parllama/releases/download/v0.10.2/parllama-0.10.2-py3-none-any.whl.sigstore.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 219322,
       "digest": "sha256:7e49dee19339b41481cf1512c06693d08fce6e06c0358c99b23531f56e265e77",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-27T23:30:20Z",
       "updated_at": "2026-12-27T23:30:20Z",
       "browser_download_url": "https://github.com/paulrobello/parllama/releases/download/v0.10.2/parllama-0.10.2.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 11098,
       "digest": "sha256:e68002424f1b0b889a45e127e3121c0104c57043f1e6d791172aedf260908e1a",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-27T23:30:20Z",
       "updated_at": "2026-12-27T23:30:20Z",
       "browser_download_url": "https://github.com/paulrobello/parllama/releases/download/v0.10.2/parllama-0.10.2.tar.gz.sigstore.json"
